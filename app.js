@@ -4,7 +4,8 @@
 // On the supermarket and trip screens the header banner takes that chain's colours
 // (see supermarkets.js); the home screen keeps the plain green banner.
 (function () {
-  const form = document.getElementById("add-form");
+  const APP_NAME = "Mels Shopping App"; // shown, centred, on the home screen
+  const form =document.getElementById("add-form");
   const chainSelect = document.getElementById("store-chain");
   const input = document.getElementById("store-name");
   const errorEl = document.getElementById("form-error");
@@ -169,7 +170,8 @@
     listView.hidden = which !== "list";
     tripView.hidden = which !== "trip";
     backBtn.hidden = which === "home";
-    titleEl.textContent = store ? store.name : "Shopping";
+    titleEl.textContent = store ? store.name : APP_NAME;
+    headerEl.classList.toggle("is-home", which === "home"); // home title is centred
     applyBanner(store || null);
   }
 

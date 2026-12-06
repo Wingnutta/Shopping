@@ -33,6 +33,9 @@ html, body {
 }
 .app-header h1 { margin: 0; font-size: 1.4rem; }
 
+/* Home screen: app name centred, a little larger. */
+.app-header.is-home h1 { text-align: center; font-size: 1.6rem; font-weight: 700; }
+
 /* Supermarket and trip screens: taller banner, rounded bottom, round initial badge, big name. */
 .app-header.is-branded {
   padding-top: calc(env(safe-area-inset-top, 0px) + 20px);

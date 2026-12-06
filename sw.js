@@ -1,6 +1,6 @@
 // Caches the app shell so it opens instantly and works offline.
 // Bump CACHE when you change any file so phones pick up the update.
-const CACHE = "shopping-v9";
+const CACHE = "shopping-v10";
 const FILES = [
   "./",
   "index.html",
