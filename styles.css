@@ -1,10 +1,10 @@
 :root {
-  --green: #2e7d32;
-  --green-dark: #1b5e20;
-  --bg: #f4f7f4;
+  --brand: #7e57c2;
+  --brand-dark: #5e35b1;
+  --bg: #f6f3fb;
   --card: #ffffff;
-  --text: #1c2b1e;
-  --muted: #6b7a6d;
+  --text: #231b33;
+  --muted: #756b88;
   --danger: #c62828;
   --radius: 14px;
 }
@@ -21,7 +21,7 @@ html, body {
 
 /* --banner-bg / --banner-fg are set by app.js on the supermarket and trip screens. */
 .app-header {
-  background-color: var(--banner-bg, var(--green));
+  background-color: var(--banner-bg, var(--brand));
   /* soft light-to-dark sheen over the chain colour */
   background-image: linear-gradient(135deg, rgba(255, 255, 255, .18), rgba(0, 0, 0, .12));
   color: var(--banner-fg, #fff);
@@ -53,7 +53,7 @@ html, body {
   align-items: center;
   justify-content: center;
   background: var(--banner-fg, #fff);
-  color: var(--banner-bg, var(--green));
+  color: var(--banner-bg, var(--brand));
   font-size: 1.4rem;
   font-weight: 800;
   box-shadow: 0 2px 6px rgba(0, 0, 0, .25);
@@ -74,7 +74,7 @@ h2 { font-size: 1.05rem; color: var(--muted); margin: 8px 0 12px; font-weight: 6
   min-width: 0;
   padding: 14px;
   font-size: 1rem;
-  border: 2px solid #cfd8cf;
+  border: 2px solid #d9d0ea;
   border-radius: var(--radius);
   background: #fff;
   color: var(--text);
@@ -83,17 +83,17 @@ h2 { font-size: 1.05rem; color: var(--muted); margin: 8px 0 12px; font-weight: 6
 #add-form button { order: 2; }
 #add-form input { order: 3; flex: 1 1 100%; }
 #add-form input[hidden] { display: none; }
-#add-form input:focus, #add-form select:focus { outline: none; border-color: var(--green); }
+#add-form input:focus, #add-form select:focus { outline: none; border-color: var(--brand); }
 #add-form button {
   padding: 0 20px;
   font-size: 1rem;
   font-weight: 600;
   border: none;
   border-radius: var(--radius);
-  background: var(--green);
+  background: var(--brand);
   color: #fff;
 }
-#add-form button:active { background: var(--green-dark); }
+#add-form button:active { background: var(--brand-dark); }
 
 .error { color: var(--danger); margin: 8px 4px 0; font-size: .9rem; }
 .empty { color: var(--muted); text-align: center; margin-top: 32px; }
@@ -103,7 +103,7 @@ h2 { font-size: 1.05rem; color: var(--muted); margin: 8px 0 12px; font-weight: 6
 .card-list li {
   display: flex;
   align-items: center;
-  background-color: var(--card-bg, var(--green));
+  background-color: var(--card-bg, var(--brand));
   background-image: linear-gradient(135deg, rgba(255, 255, 255, .18), rgba(0, 0, 0, .12));
   color: var(--card-fg, #fff);
   border-radius: 20px;
@@ -133,7 +133,7 @@ h2 { font-size: 1.05rem; color: var(--muted); margin: 8px 0 12px; font-weight: 6
   align-items: center;
   justify-content: center;
   background: var(--card-fg, #fff);
-  color: var(--card-bg, var(--green));
+  color: var(--card-bg, var(--brand));
   font-size: 1.4rem;
   font-weight: 800;
   box-shadow: 0 2px 6px rgba(0, 0, 0, .2);
@@ -152,6 +152,6 @@ h2 { font-size: 1.05rem; color: var(--muted); margin: 8px 0 12px; font-weight: 6
 .store-delete:active { opacity: 1; }
 
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #121812; --card: #1d261e; --text: #e6efe6; --muted: #93a595; }
-  #add-form input, #add-form select { background: #1d261e; border-color: #3a4a3c; }
+  :root { --bg: #15121c; --card: #211c2c; --text: #ece7f5; --muted: #a49bb8; }
+  #add-form input, #add-form select { background: #211c2c; border-color: #3d3452; }
 }

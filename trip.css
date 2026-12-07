@@ -9,18 +9,18 @@
   font-weight: 700;
   border: none;
   border-radius: var(--radius);
-  background: var(--accent, var(--green));
+  background: var(--accent, var(--brand));
   color: #fff;
 }
 .newlist-btn:active { filter: brightness(.85); }
-.newlist-btn:disabled { background: #cfd8cf; color: var(--muted); }
+.newlist-btn:disabled { background: #d9d0ea; color: var(--muted); }
 
 .tool-btn[hidden] { display: none; }
-.is-choosing #choose-btn { background: var(--accent, var(--green)); color: #fff; }
+.is-choosing #choose-btn { background: var(--accent, var(--brand)); color: #fff; }
 
 /* Choose mode: ticked items are on the trip (normal colour, filled tick). */
-.item-row.is-chosen .item-box { background: var(--accent, var(--green)); }
+.item-row.is-chosen .item-box { background: var(--accent, var(--brand)); }
 
 @media (prefers-color-scheme: dark) {
-  .newlist-btn:disabled { background: #2a352b; }
+  .newlist-btn:disabled { background: #2d2640; }
 }

@@ -29,8 +29,8 @@ const Chains = (() => {
     { key: "froiz",     name: "Froiz",                 bg: "#E30613", fg: "#ffffff" }
   ];
 
-  // Used when a supermarket has no chain (the plain green look).
-  const DEFAULT = { key: null, name: "", bg: "#2e7d32", fg: "#ffffff", accent: "#2e7d32" };
+  // Used when a supermarket has no chain (the plain purple look).
+  const DEFAULT = { key: null, name: "", bg: "#7e57c2", fg: "#ffffff", accent: "#7e57c2" };
 
   // All chains, in the order they should appear in the dropdown.
   function all() {
@@ -47,7 +47,7 @@ const Chains = (() => {
   }
 
   // Colours for a saved supermarket { name, chain }: { bg, fg, accent, ... }.
-  // Order: its saved chain, then a name match (older supermarkets typed by hand), then green.
+  // Order: its saved chain, then a name match (older supermarkets typed by hand), then purple.
   function themeFor(store) {
     const chain = store ? byKey(store.chain) || byName(store.name) : null;
     if (!chain) return DEFAULT;
